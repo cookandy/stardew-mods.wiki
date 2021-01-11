@@ -21,3 +21,7 @@ The following changes have been made to the [DeepWoods](https://www.nexusmods.co
         "Neutral": 60,
         "GoodLuck": 80
 ```
+
+### Related Commits
+
+- [0b860ac](https://github.com/cookandy/stardew-mods/commit/0b860ac9f13c90cc371cf3754086fa09ab5f937b)
