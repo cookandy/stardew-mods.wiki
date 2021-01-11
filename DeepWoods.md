@@ -2,13 +2,13 @@ The following changes have been made to the [DeepWoods](https://www.nexusmods.co
 
 - ChanceForClearing
 
-```
+```json
          "Range": 10
 ```
 
 - ChanceForHalfMonsterCount
 
-```
+```json
         "BadLuck": 40,
         "Neutral": 60,
         "GoodLuck": 80
@@ -16,7 +16,7 @@ The following changes have been made to the [DeepWoods](https://www.nexusmods.co
 
 - ChanceForUnbuffedMonster
 
-```
+```json
         "BadLuck": 40,
         "Neutral": 60,
         "GoodLuck": 80
