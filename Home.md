@@ -1,4 +1,4 @@
-Welcome to the stardew-mods wiki!
+I will attempt to document any out-of-box changes here.
 
 ## Mod Changes
 
