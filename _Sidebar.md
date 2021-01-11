@@ -6,3 +6,4 @@
 
 - [DeepWoods](DeepWoods)
 - [Lookup Anything](LookupAnything)
+- [Stardew Valley Expanded](SVE)
