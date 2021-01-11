@@ -1,3 +1,4 @@
 ## Mod Changes
 
-[DeepWoods](DeepWoods)
+- [DeepWoods](DeepWoods)
+- [Lookup Anything](LookupAnything)
